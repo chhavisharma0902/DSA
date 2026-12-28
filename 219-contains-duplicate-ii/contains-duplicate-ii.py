@@ -6,10 +6,9 @@ class Solution(object):
         :rtype: bool
         """
         i = 0 
-        n = len(nums)
         window = set()
 
-        for j in range(0,n):
+        for j in range(0,len(nums)):
             if abs(i-j) > k :
                 window.remove(nums[i])
                 i = i + 1
@@ -18,6 +17,6 @@ class Solution(object):
                 return True
 
             window.add(nums[j])
-            
+
         return False
     
