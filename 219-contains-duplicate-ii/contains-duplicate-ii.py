@@ -7,8 +7,9 @@ class Solution(object):
         """
         i = 0 
         window = set()
-
-        for j in range(0,len(nums)):
+        n = len(nums)
+        j = 0
+        while j < n:
             if abs(i-j) > k :
                 window.remove(nums[i])
                 i = i + 1
@@ -17,6 +18,7 @@ class Solution(object):
                 return True
 
             window.add(nums[j])
+            j = j + 1
 
         return False
     
